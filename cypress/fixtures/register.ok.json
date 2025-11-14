@@ -1,0 +1,8 @@
+{
+  "razonSocial": "Mi Empresa",
+  "email": "test@example.com",
+  "telefono": "3511234567",
+  "cuit": "20333444555",
+  "password": "MiPass123",
+  "confirmPassword": "MiPass123"
+}
